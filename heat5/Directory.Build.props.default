@@ -1,0 +1,5 @@
+<Project>
+    <PropertyGroup>
+        <GameManagedDir>YOUR_GAME_PATH\NASCARHeat5_Data\Managed</GameManagedDir>
+    </PropertyGroup>
+</Project>
